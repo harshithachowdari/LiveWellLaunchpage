@@ -1,0 +1,226 @@
+*{
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.first{
+    background-color:rgba(32, 148, 78, 0.811);
+    display: flex;
+    flex-direction: column;
+}
+
+.body{
+    background-image: url('https://livewelloutdoors.com/wp-content/uploads/2024/05/page-banner-default-scaled-1.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: center;
+    border-radius: 0 0 30% 80%;
+    min-height: 100vh;
+}
+
+.head{
+    position:sticky;
+    background-color:rgb(76, 186, 245);
+    color: white;
+    text-align: center;
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: fixed;
+    width: 100%;
+    top: 50px;
+}
+
+.header:hover{
+    color:rgba(32, 148, 78, 0.811);
+}
+
+.contents a{
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+.consult a{
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.fixed{
+    position: fixed;
+    right: 0%;
+    top: 140px;
+    background-color:rgba(32, 148, 78, 0.811);
+    padding: 10px;
+}
+
+.consultbutton{
+    background-color: transparent;
+    padding: 15px;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 3px solid white;
+    margin: 6px;
+    border-radius: 30px;
+}
+
+.centertext{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+}
+
+.centertext h1{
+    font-size: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.centertext p{
+    font-size: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.centertext button{
+    background-color: rgba(32, 148, 78, 0.811);
+    padding: 15px;
+    font-weight: bolder;
+    border-radius: 30px;
+    border-color: transparent;
+}
+
+.imagedown{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.imagedown h1{
+    font-size: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.imagedown p{
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.accessnow{
+    background-color: rgb(34, 82, 122);
+    padding: 15px;
+    border-radius: 30px;
+    border-color: transparent;
+    font-weight: bolder;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.places{
+    background-color: rgb(34, 82, 122);
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.consultation{
+    display: flex;
+    justify-content: space-around;
+}
+
+.consultation h1{
+    font-size: 35px;
+    color: rgb(34, 82, 122);
+}
+
+.consultation p{
+    font-size: 25px;
+    color: rgb(34, 82, 122);
+}
+
+.consultation button{
+    color:white;
+    padding: 15px;
+    background-color:rgb(34, 82, 122);
+    border-radius: 30px;
+    font-weight: bolder;
+    font-size: 20px;
+    border-color: transparent;
+}
+
+.guidance{
+    background-color: rgb(34, 82, 122);
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.consult1{
+    display: flex;
+    justify-content: space-evenly;
+}
+.consult1 h1{
+    font-size: 35px;
+    color: rgb(34, 82, 122);
+}
+
+.consult1 p{
+    font-size: 25px;
+    color: rgb(34, 82, 122);
+}
+
+.consult1 button{
+    color:white;
+    padding: 15px;
+    background-color:rgba(32, 148, 78, 0.811);
+    border-radius: 30px;
+    font-weight: bolder;
+    font-size: 20px;
+    border-color: transparent;
+}
+
+.readmore{
+    background-color: rgba(32, 148, 78, 0.811);
+    display: flex;
+    justify-content: space-evenly;
+    padding: 50px;
+}
+
+.readmore h1{
+    font-size: 35px;
+    color: white;
+}
+
+.readmore p{
+    font-size: 25px;
+    color: white;
+}
+
+.readmore button{
+    color:rgb(34, 82, 122);
+    padding: 15px;
+    background-color:white;
+    border-radius: 30px;
+    font-weight: bolder;
+    font-size: 20px;
+    border-color: transparent;
+}
+
+.readmore img{
+    border-radius: 50%;
+}
+
+.footer{
+    background-color: rgb(34, 82, 122);
+    display: flex;
+    justify-content: space-around;
+    padding: 80px;
+}
